@@ -15,7 +15,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/jest": "^30.0.0",
-    "@types/node": "^25.5.0",
+    "@types/node": "^26.6.11",
     "aws-cdk": "2.1128.1",
     "eslint": "^10.5.0",
     "globals": "^17.7.0",
